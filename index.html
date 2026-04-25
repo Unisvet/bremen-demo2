@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> <!-- Or custom favicon -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Svetlana Meissner | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <header class="hero">
+        <div class="hero-content">
+          <img src="/profile.png" alt="Svetlana Meissner Profile" class="profile-image" />
+          <p class="greeting">Hi, I'm</p>
+          <h1 class="name-title">Svetlana Meissner</h1>
+          <p class="bio">I build digital experiences and AI-driven solutions.</p>
+          <a href="#projects" class="btn-primary">View My Work</a>
+        </div>
+        <div class="hero-background"></div>
+      </header>
+
+      <main id="projects" class="projects-section">
+        <div class="container">
+          <h2 class="section-title">GitHub Projects</h2>
+          <div id="projects-grid" class="projects-grid">
+            <!-- Project cards will be injected here by JS -->
+            <div class="loader">Loading projects...</div>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>&copy; 2026 Svetlana Meissner. Built with Vite & Vanilla JS.</p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
